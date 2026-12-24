@@ -1,0 +1,16 @@
+[package]
+name = "fp-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "FastPassword Rust 版命令行：派生、自检、强度、保险库清单"
+
+[[bin]]
+name = "fp"
+path = "src/main.rs"
+
+[dependencies]
+fp-core = { path = "../fp-core" }
+fp-storage = { path = "../fp-storage" }
+zeroize = "1.9.2"

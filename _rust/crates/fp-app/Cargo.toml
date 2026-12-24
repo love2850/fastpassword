@@ -1,0 +1,20 @@
+[package]
+name = "fp-app"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "FastPassword 桌面版（CPUI 界面，Rust 重写）"
+
+[[bin]]
+name = "FastPassword"
+path = "src/main.rs"
+
+[dependencies]
+fp-core = { path = "../fp-core" }
+fp-storage = { path = "../fp-storage" }
+cpui = { path = "../../../_cpui-src/cpui-dev/crates/cpui" }
+cpui-desktop = { path = "../../../_cpui-src/cpui-dev/crates/cpui-desktop" }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+zeroize = "1.9.2"

@@ -1,0 +1,45 @@
+## 构建产物
+target/
+*.user
+*.lock.json.bak
+
+## 发布产物
+dist/
+publish/
+artifacts/
+*.zip
+
+## 运行时产物
+@AutomationLog.txt
+*.log
+logs/
+
+## 保险库与配置——绝不入库
+## data\ 里是真实的密码库、settings.json（含本机习惯）、selfcheck.json（含机器指纹）
+## 还有日志。误提交等于把使用者的密码库连同机器指纹一起公开。
+data/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+settings.json
+selfcheck.json
+*.broken
+
+## 工作区记忆与本地会话记录（含对话内容，只属于本机）
+.workbuddy/
+
+## 探查用的临时工程（不参与正式构建）
+_probe_*/
+
+## _rust 下的本地测试沙盒（界面截图、测试库副本、测试向量、exe 副本，不入库）
+_rust/_*/
+
+## 本地 UI 设计稿画布（引用本地测试截图）
+*.miora
+
+## 第三方参考源码（原作者未附 LICENSE，不适合再分发；本地保留仅供对照）
+reference/
+
+## IDE
+.idea/

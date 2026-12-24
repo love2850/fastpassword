@@ -1,0 +1,9 @@
+/target
+.DS_Store
+
+# Local development notes.
+/docs/dev/
+
+# What a failed snapshot comparison leaves beside its reference.
+*.new.png
+*.diff.png
