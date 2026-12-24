@@ -1031,7 +1031,7 @@ checksum = "aa9a19cbb55df58761df49b23516a86d432839add4af60fc256da840f66ed35b"
 
 [[package]]
 name = "fp-app"
-version = "0.1.0"
+version = "1.2.0"
 dependencies = [
  "cpui",
  "cpui-desktop",
@@ -1044,7 +1044,7 @@ dependencies = [
 
 [[package]]
 name = "fp-cli"
-version = "0.1.0"
+version = "1.2.0"
 dependencies = [
  "fp-core",
  "fp-storage",
@@ -1053,7 +1053,7 @@ dependencies = [
 
 [[package]]
 name = "fp-core"
-version = "0.1.0"
+version = "1.2.0"
 dependencies = [
  "aes-gcm",
  "argon2",
@@ -1067,7 +1067,7 @@ dependencies = [
 
 [[package]]
 name = "fp-storage"
-version = "0.1.0"
+version = "1.2.0"
 dependencies = [
  "fp-core",
  "rusqlite",

@@ -28,7 +28,7 @@ use settings::{AppSettings, THEME_DARK, THEME_LIGHT};
 use worker::{Job, Worker, WorkerEvent};
 
 const APP_ID: &str = "com.fastpassword.app";
-const APP_VERSION: &str = "0.1.0";
+const APP_VERSION: &str = env!("CARGO_PKG_VERSION");
 const HOTKEY_TOGGLE: &str = "mod-alt-p";
 const MIN_MASTER_LEN: usize = 6;
 const AUTO_LOCK_DELAY: Duration = Duration::from_secs(10);

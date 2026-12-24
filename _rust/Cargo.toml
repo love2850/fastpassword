@@ -3,7 +3,7 @@ resolver = "3"
 members = ["crates/fp-core", "crates/fp-storage", "crates/fp-cli", "crates/fp-app"]
 
 [workspace.package]
-version = "0.1.0"
+version = "1.2.0"
 edition = "2024"
 rust-version = "1.89"
 license = "MIT"
